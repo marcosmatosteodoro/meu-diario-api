@@ -18,6 +18,7 @@ export class UserController extends AbstractController {
       email: true,
       password: true,
       resetPassword: true,
+      weights: true,
       createdAt: true,
       updatedAt: true
     };
