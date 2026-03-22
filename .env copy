@@ -1,0 +1,30 @@
+NODE_ENV=development
+PORT=8080
+ENV_CHECK=development
+NAME=meu-diario-api
+
+# This was inserted by `prisma init`:
+# Environment variables declared in this file are NOT automatically loaded by Prisma.
+# Please add `im  port "dotenv/config";` to your `prisma.config.ts` file, or use the Prisma CLI with Bun
+# to load environment variables from .env files: https://pris.ly/prisma-config-env-vars.
+
+# Prisma supports the native connection string format for PostgreSQL, MySQL, SQLite, SQL Server, MongoDB and CockroachDB.
+# See the documentation for all the connection string options: https://pris.ly/d/connection-strings
+
+# The following `prisma+postgres` URL is similar to the URL produced by running a local Prisma Postgres 
+# server with the `prisma dev` CLI command, when not choosing any non-default ports or settings. The API key, unlike the 
+# one found in a remote Prisma Postgres URL, does not contain any sensitive information.
+
+# === CONFIGURAÇÃO DO BANCO DE DADOS ===
+# DATABASE_URL="postgresql://postgres:postgres@db:5432/diarioclasse"
+DATABASE_URL="postgresql://postgres:postgres@localhost:5432/diarioclasse"
+# Database
+_DATABASE_URL="postgres://488f8de817dfd26b35780f012588df35f0702f640d7a4cbc54d1be7d61b71b33:sk_aK-rrOQSvup9ZeKGmQ5uK@db.prisma.io:5432/postgres?sslmode=require"
+_POSTGRES_URL="postgres://488f8de817dfd26b35780f012588df35f0702f640d7a4cbc54d1be7d61b71b33:sk_aK-rrOQSvup9ZeKGmQ5uK@db.prisma.io:5432/postgres?sslmode=require"
+_PRISMA_DATABASE_URL="postgres://488f8de817dfd26b35780f012588df35f0702f640d7a4cbc54d1be7d61b71b33:sk_aK-rrOQSvup9ZeKGmQ5uK@db.prisma.io:5432/postgres?sslmode=require"
+
+# JWT SECRETS
+JWT_SECRET_TOKEN=d3570e19a47e54d9d88d75613fd2f24ebab0e12ddead733ca51b0e8875c69c5b
+JWT_REFRESH_TOKEN=3de8f88e31c8615421bfd56a74e47ce20855d9322171eacf7626ecb39d9881e5
+JWT_EXP_SECONDS=604800 # 7 dias
+JWT_REFRESH_EXP_SECONDS=2592000 # 30 dias
